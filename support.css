@@ -1,0 +1,64 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Poppins, sans-serif;
+    background:#f5f5f5;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    min-height:100vh;
+}
+
+.support-container{
+    width:350px;
+    background:white;
+    border:1px solid #ddd;
+}
+
+.support-header{
+    background:#345622;
+    color:white;
+
+    text-align:center;
+
+    padding:15px;
+
+    font-size:20px;
+    font-weight:600;
+}
+
+.chat-body{
+    padding:20px;
+}
+
+.bot-message{
+    font-size:18px;
+    margin-bottom:15px;
+}
+
+.options{
+    margin-left:25px;
+    line-height:2;
+    margin-bottom:25px;
+}
+
+.options li{
+    cursor:pointer;
+}
+
+.options li:hover{
+    color:#345622;
+}
+
+#response-box{
+    padding:15px;
+    background:#f5f5f5;
+    border-radius:8px;
+    min-height:60px;
+}

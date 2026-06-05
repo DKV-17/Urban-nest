@@ -8,3 +8,8 @@ paymentBtn.addEventListener("click", function(){
 trackBtn.addEventListener("click", function(){
     window.location.href = "track.html";
 });
+const trackBtn = document.querySelector("#trackBtn");
+
+trackBtn.addEventListener("click", function(){
+    window.location.href = "track.html";
+});

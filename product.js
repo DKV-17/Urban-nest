@@ -25,3 +25,4 @@ categoryRadios.forEach(function(radio){
         });
     });
 });
+

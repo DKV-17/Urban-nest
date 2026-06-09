@@ -1,28 +1,26 @@
+
 const categoryRadios = document.querySelectorAll('input[name="category"]');
-const productCards = document.querySelectorAll(".product-card");
+const productLinks = document.querySelectorAll(".product-link");
 
 categoryRadios.forEach(function(radio){
+
     radio.addEventListener("change", function(){
 
         const selectedCategory = this.value;
 
-        console.log("Selected Category:", selectedCategory);
+        productLinks.forEach(function(link){
 
-        productCards.forEach(function(card){
-
+            const card = link.querySelector(".product-card");
             const productCategory = card.dataset.category;
 
-            if(selectedCategory === "all"){
-                card.style.display = "block";
-            }
-            else if(productCategory === selectedCategory){
-                card.style.display = "block";
-            }
-            else{
-                card.style.display = "none";
+            if(selectedCategory === "all" || productCategory === selectedCategory){
+                link.style.display = "block";
+            }else{
+                link.style.display = "none";
             }
 
         });
-    });
-});
 
+    });
+
+});

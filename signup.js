@@ -43,6 +43,8 @@ form.addEventListener("submit", function(e){
     }
 
     alert("Sign Up Successful");
+
+    window.location.href = "login.html";
 });
 
 

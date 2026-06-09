@@ -220,3 +220,7 @@ nav ul li{
 .footer-links span:hover{
     color:white;
 }
+.product-link{
+    text-decoration:none;
+    color:inherit;
+}
